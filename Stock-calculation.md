@@ -1,11 +1,7 @@
-Whether a product is on stock or not, depends on several factors. These factors are visible in one table on the stock index page. The formula is: 
-
-**Purch + Repair - Sold - Hold - Used - Off = Stock**
-
-The fields mean:
+Whether a product is on stock or not, depends on several factors. These factors are visible in one table on the stock index page. The fields mean:
 
 - Purch: Products purchased, quantity is stored in purchase order
-- Repair: Products in repair, quantity is stored in repair sales order
+- Stock: Products purchased and having status with "is Stock" checked, minus sold quantity of these products
+- Sale: Products purchased and having status with "is Stock" and "is Saleable" checked, minus sold quantity of these products
+- Hold: Products in stock minus saleable products
 - Sold: Products sold, quantity is stored in sales order
-- Hold: Products on hold, quantity is stored in product edit modal
-- Off: Products written off, quantity is stored in product edit modal
