@@ -22,5 +22,5 @@ Only use the _--force_ parameter if you are sure what you are doing. Forcing the
 
 > `php bin/console cache:clear --no-warmup --env=prod`
 
-Replace _prod_ with _dev_ if you are running the application in the development environment.
+Replace _prod_ with _dev_ if you are running the application in the development environment. If this command does not work, you could also remove the cache folder inside /var.
 
