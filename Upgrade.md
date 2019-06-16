@@ -6,7 +6,7 @@ To upgrade an existing installation, follow these steps:
 
 Replace _master_ with _test_ to pull the test branch.
 
-2. Copy or move the content of folder `/web` to the public folder on your server. Exclude file `app_dev.php` from this action.
+2. Copy or move the content of folder `/web` to the public folder on your server. Exclude file `app_dev.php` or `app.php`from this action.
 
 3. To check if new dependencies should be installed:
 
