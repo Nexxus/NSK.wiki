@@ -25,10 +25,10 @@ All possible options and its default settings are:
 
 ```javascript
 {
-            recaptchaKey: '',
-            orderStatusName: "To plan and pickup",
-            maxAddresses: 10,
-            origin: null
-        }
+    recaptchaKey: '6LdzW4QUAAAAANRAfkgl8Cz4-QNUcNEJomOj5wgX',
+    orderStatusName: "To plan and pickup",
+    maxAddresses: 10,
+    origin: null
+}
 ```
 
