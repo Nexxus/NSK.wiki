@@ -1,0 +1,34 @@
+Pickup objects are purchase orders that should be picked up by your organisation. When an order is a Pickup, extra details, like a logistics planning, can be added. In your corporate website, you can include the pickup form which can process pickup requests into Nexxus. The minimal settup for this is:
+
+```html
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <title>Nexxus pickup form test</title>
+  </head>
+  <body>
+  
+    <div id="pickupform"></div>
+  
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://nexxus.eco/nsk/js/jquery.nexxus-pickup.js"></script>
+    <script>
+        $("#pickupform").nexxusPickup({
+            recaptchaKey: 'YOURRECAPTCHAKEYASSUPPLIEDBYRECAPTCHA'
+        });
+    </script>
+  </body>
+</html>
+```
+
+All possible options and its default settings are:
+
+```javascript
+{
+            recaptchaKey: '',
+            orderStatusName: "To plan and pickup",
+            maxAddresses: 10,
+            origin: null
+        }
+```
+
