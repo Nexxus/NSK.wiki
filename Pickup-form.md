@@ -32,3 +32,4 @@ All possible options and its default settings are:
 }
 ```
 
+The form is styled by Bootstrap 3.3. The Bootstrap library is loaded if not done yet by your parent page. Please feel free to override the standard Bootstrap styling as you like.
