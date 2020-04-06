@@ -24,3 +24,5 @@ Only use the _--force_ parameter if you are sure what you are doing. Forcing the
 
 Replace _prod_ with _dev_ if you are running the application in the development environment. If this command does not work, you could also remove the cache folder inside /var.
 
+In the main README of this repo you can read how to install a fresh new application.
+
