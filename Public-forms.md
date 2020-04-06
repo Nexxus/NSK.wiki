@@ -59,26 +59,22 @@ The sales order form provides a way to implement a minimal webstore in minutes. 
             products: [
               {
                 name: 'Desktop computers',
-                price: 149,
-                productTypeId: 1
+                price: 149
               },
               {
                 name: 'Basis laptops',
                 remark: '(langere levertijd)',
-                price: 225,
-                productTypeId: 2
+                price: 225
               },
               {
                 name: 'Geavanceerde laptops',
                 remark: '(bij einde voorraad leveren we een vergelijkbare kwaliteit)',
-                price: 349,
-                productTypeId: 1
+                price: 349
               },
               {
                 name: 'Nieuwe laptops',
                 remark: '(bij einde voorraad leveren we een vergelijkbare kwaliteit)',
-                price: 549,
-                productTypeId: 1
+                price: 549
               },
             ]
         });
