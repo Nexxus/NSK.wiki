@@ -56,9 +56,28 @@ The sales order form provides a way to implement a minimal webstore in minutes. 
     <script>
         $("#orderform").nexxusOrder({
             recaptchaKey: 'YOURRECAPTCHAKEYASSUPPLIEDBYRECAPTCHA',
-            products: {
-            
-            }
+            products: [
+              {
+                name: 'Desktop computers',
+                price: 149,
+                productTypeId: 1
+              },
+              {
+                name: 'Basis laptops (langere levertijd)',
+                price: 225,
+                productTypeId: 2
+              },
+              {
+                name: 'Geavanceerde laptops (bij einde voorraad leveren we een vergelijkbare kwaliteit)',
+                price: 349,
+                productTypeId: 2
+              },
+              {
+                name: 'Nieuwe laptops (bij einde voorraad leveren we een vergelijkbare kwaliteit)',
+                price: 549,
+                productTypeId: 2
+              },
+            ]
         });
     </script>
   </body>
@@ -70,10 +89,9 @@ All possible options and its default settings are:
 ```javascript
 {
  recaptchaKey: '6LdzW4QUAAAAANRAfkgl8Cz4-QNUcNEJomOj5wgX',
- orderStatusName: 'To plan and pickup',
- maxAddresses: 16,
- locationId: 1,
- origin: 'Copiatek'
+ products: [],
+ orderStatusName: 'Products to assign',
+ locationId: 1
 }
 ```
 
