@@ -45,7 +45,7 @@ The sales order form provides a way to implement a minimal webstore in minutes. 
 <!DOCTYPE html>
 <html lang="nl">
   <head>
-    <title>Nexxus pickup form test</title>
+    <title>Nexxus order form test</title>
   </head>
   <body>
   
