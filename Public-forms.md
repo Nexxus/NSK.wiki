@@ -59,6 +59,7 @@ The sales order form provides a way to implement a minimal webstore in minutes. 
             products: [
               {
                 name: 'Desktop computers',
+                remark: null,
                 price: 149
               },
               {
