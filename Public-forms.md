@@ -33,7 +33,8 @@ All possible options and its default settings are:
  orderStatusName: 'To plan and pickup',
  maxAddresses: 16,
  locationId: 1,
- origin: 'Copiatek'
+ origin: 'Copiatek',
+ confirmPage: 'http://www.blabla.com/confirmpage.php'
 }
 ```
 
@@ -91,7 +92,8 @@ All possible options and its default settings are:
  recaptchaKey: '6LdzW4QUAAAAANRAfkgl8Cz4-QNUcNEJomOj5wgX',
  products: [],
  orderStatusName: 'Products to assign',
- locationId: 1
+ locationId: 1,
+ confirmPage: 'http://www.blabla.com/confirmpage.php'
 }
 ```
 
